@@ -1,0 +1,23 @@
+---
+title: "survblendr"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{survblendr}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, eval=FALSE}
+library(survblendr)
+data(survblendr_demo)
+
+fit <- survblendr_extrapolate(
+  survblendr_demo, t_obs = 10, t_max = 25, interval = 1,
+  anchor_t = 25, anchor_mean_Sa = 0.035,
+  nsim_inla = 2000, nsim_ext = 2000,
+  inla_threads = 1, seed = 20240901
+)
+
+plot_curves(fit)
+survblendr_summary_table(fit, years = 10:25)
+```

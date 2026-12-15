@@ -1,0 +1,31 @@
+Package: survblendr
+Type: Package
+Title: Adaptive Spline-Weighted Blending for Survival Extrapolation
+Version: 0.1.0
+Authors@R: c(person("Hao", "Chen", email = "hche2036@uni.sydney.edu.au", role = c("aut","cre")))
+Description: Survival extrapolation by spline-weighted blending of a piecewise-exponential model fitted via INLA over the observed window and an anchored Gompertz tail.
+License: MIT + file LICENSE
+URL: https://github.com/haohaostats/survblendr
+BugReports: https://github.com/haohaostats/survblendr/issues
+Depends: R (>= 4.0)
+Imports:
+    stats,
+    utils,
+    ggplot2,
+    survival,
+    INLA,
+    mgcv,
+    scam,
+    withr
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0),
+    pkgdown
+VignetteBuilder: knitr
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+Additional_repositories: https://inla.r-inla-download.org/R/stable
+RoxygenNote: 7.3.2
